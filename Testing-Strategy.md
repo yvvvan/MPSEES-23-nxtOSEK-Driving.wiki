@@ -1,3 +1,4 @@
+Point | Description
 :--- | :---
 **Name of the Project:** | MPSEES23 - nxtOSEK Driving Team II
 **Type of Computing Environments:** | Raspbian (Operating System of the Raspberry Pi), Web-based 
