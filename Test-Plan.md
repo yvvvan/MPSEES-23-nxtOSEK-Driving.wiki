@@ -15,11 +15,10 @@ Test Name | Start Date | End Date | Description
 Create Map | 28.06. | 19.07. | Robot creates the map in which it is placed autonomously
 Drive Path | 28.06. | 19.07. | The robot can drive autonomously from Point A to Point B on the map controlled via the Web-Interface
 
-
-### Backend:
    
 
 ## Unit Tests:
+
 ### Mapping:
  - TODO
 ### Path Finding:
@@ -31,6 +30,7 @@ Test Name | Start Date | End Date | Description
 :-- | :-- | :-- | :--
 Ping between Backend and Controller | 22.05. | 19.07. | send ping
 ### Library:
+
 
 Test Name | Start Date | End Date | Description
 :-- | :-- | :-- | :--
