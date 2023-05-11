@@ -1,9 +1,9 @@
 Point | Description
 :--- | :---
-**Name of the Project:** | MPSEES23 - nxtOSEK Driving Team II
-**Type of Computing Environments:** | Raspbian (Operating System of the Raspberry Pi), Web-based 
-**Type of Software:** | Web-based GUI, User-Level Application on the Raspberry Pi
-**User Demographics:** | Mostly the Developer, maybe at the end User, which are completely new to the system
+**Name of the Project** | MPSEES23 - nxtOSEK Driving Team II
+**Type of Computing Environments** | Raspbian (Operating System of the Raspberry Pi), Web-based 
+**Type of Software** | Web-based GUI, User-Level Application on the Raspberry Pi
+**User Demographics** | Mostly the Developer, maybe at the end User, which are completely new to the system
 **Purpose of Testing** | Satisfy the created requirements, verify that Code on the master branch is functional
 **Phases of Testing** | -
 **Scope of Testing** | -
