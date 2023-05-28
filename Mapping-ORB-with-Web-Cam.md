@@ -174,13 +174,19 @@ following the instruction [melodic/Installation/Ubuntu - ROS Wiki](http://wiki.r
    
    sed -i 's+cv::Mat Xw = pMP->GetWorldPos();+cv::Mat Xw;\ncv::eigen2cv(pMP->GetWorldPos(), Xw);+g' ./Examples/ROS/ORB_SLAM3/src/AR/ViewerAR.cc
    sed -i 's+vPoints.push_back(pMP->GetWorldPos());+cv::Mat WorldPos;\ncv::eigen2cv(pMP->GetWorldPos(), WorldPos);\nvPoints.push_back(WorldPos);+g' ./Examples/ROS/ORB_SLAM3/src/AR/ViewerAR.cc
-   sed -i '27s+^+#include <Eigen/Dense>\n#include <opencv2/core/eigen.hpp>\n#include <opencv2/opencv.hpp>+' ./Examples/ROS/ORB_SLAM3/src/AR/ros_mono_ar.cc
+   sed -i '27s+^+#include <Eigen/Dense>\n#include <opencv2/core/eigen.hpp>\n#include <opencv2/opencv.hpp>\n+' ./Examples/ROS/ORB_SLAM3/src/AR/ViewerAR.cc
+   sed -i '27s+^+#include <Eigen/Dense>\n#include <opencv2/core/eigen.hpp>\n#include <opencv2/opencv.hpp>\n+' ./Examples/ROS/ORB_SLAM3/src/AR/ros_mono_ar.cc
    sed -i 's+cv::Mat Tcw = mpSLAM->TrackMonocular(cv_ptr->image,cv_ptr->header.stamp.toSec());+cv::Mat Tcw;\nSophus::SE3f Tcw_SE3f = mpSLAM->TrackMonocular(cv_ptr->image,cv_ptr->header.stamp.toSec());\nEigen::Matrix4f Tcw_Matrix = Tcw_SE3f.matrix();\ncv::eigen2cv(Tcw_Matrix, Tcw);\n+g' ./Examples/ROS/ORB_SLAM3/src/AR/ros_mono_ar.cc
    ```
 
 
 
-4. build
+3. build
+   ```bash
+   #first build normal verison to get libORB_SLAM3.so
+   sed -i 's+OpenCV 4.4+OpenCV 3.2+g' CMakeLists.txt
+   ./build.sh
+   ```
    
    ```bash
    ./build_ros.sh
@@ -188,7 +194,7 @@ following the instruction [melodic/Installation/Ubuntu - ROS Wiki](http://wiki.r
 
 
 
-5. run
+4. run
    
    ```bash
    # Terminal 1
