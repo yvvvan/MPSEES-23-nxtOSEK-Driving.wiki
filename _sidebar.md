@@ -2,10 +2,10 @@
 ### Meeting Notes
 - [04.05.2023](Meeting0405)
 - [11.05.2023](Meeting1105)
-- [17.05.2023](Meeting1705.md)
-- [01.06.2023](Meeting0106.md)
-- [22.05.2023](Meeting2205.md)
-- [29.06.2023](29.06.2023.md)
+- [17.05.2023](Meeting1705)
+- [01.06.2023](Meeting0106)
+- [22.05.2023](Meeting2205)
+- [29.06.2023](29.06.2023)
 
 ### Quality Management
 - [Coding Styles](Coding-Styles)
