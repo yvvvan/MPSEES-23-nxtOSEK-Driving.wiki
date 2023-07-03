@@ -1,4 +1,4 @@
-Welcome to the Wiki of Driving Group 1 :smile:
+Welcome to the Wiki of Driving Group 2 :smile:
 
 ## How to create a Wiki Page
 1. Press the `New Page` Button on the top right-hand corner
