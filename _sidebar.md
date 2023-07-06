@@ -6,6 +6,7 @@
 - [01.06.2023](Meeting0106)
 - [22.05.2023](Meeting2205)
 - [29.06.2023](29.06.2023)
+- [06.07.2023](Meeting0607)
 
 ### Quality Management
 - [Coding Styles](Coding-Styles)
