@@ -1,6 +1,6 @@
 # Meeting 06.06.2023
 
-## Devlopment:  
+## Development:  
 **Niklas:**  
 git setting update
 
